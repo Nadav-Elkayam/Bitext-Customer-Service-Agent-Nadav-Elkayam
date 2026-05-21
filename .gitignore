@@ -1,0 +1,7 @@
+.env
+checkpoints.db
+profile_*.json
+__pycache__/
+.venv/
+.vscode/
+.cursor/
